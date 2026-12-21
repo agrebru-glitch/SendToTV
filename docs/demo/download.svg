@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-labelledby="title">
+  <title id="title">Скачать SendToTV для Android TV 8.0 и новее, APK</title>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0.7">
+      <stop stop-color="#527ff6"/>
+      <stop offset="0.55" stop-color="#3968ed"/>
+      <stop offset="1" stop-color="#2b55cf"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="358" height="86" rx="22" fill="url(#blue)" stroke="#5b8cff" stroke-width="2"/>
+  <rect x="32" y="16" width="56" height="56" rx="16" fill="white" fill-opacity=".15"/>
+  <path d="M60 28v21m-9-9 9 9 9-9m-24 10v5a4 4 0 0 0 4 4h22a4 4 0 0 0 4-4v-5"
+        stroke="white" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="white">
+    <text x="109" y="42" font-size="29" font-weight="700">Скачать</text>
+    <text x="110" y="65" font-size="16" font-weight="500">APK · Android TV 8.0+</text>
+  </g>
+  <path d="m313 36 8 8-8 8" stroke="#e2e9fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
