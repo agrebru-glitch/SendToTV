@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- экран для аудио: обложка, название, исполнитель -->
+    <LinearLayout
+        android:id="@+id/audioPane"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_screen"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingBottom="120dp"
+        android:visibility="gone">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/audioCover"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/Shape.Rounded" />
+
+        <LinearLayout
+            android:layout_width="380dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/audioTitle"
+                style="@style/Text.Headline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="3"
+                android:ellipsize="end"
+                tools:text="Название трека" />
+
+            <TextView
+                android:id="@+id/audioArtist"
+                style="@style/Text.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="18sp"
+                tools:text="Исполнитель" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:show_buffering="when_playing"
+        app:show_subtitle_button="true"
+        app:show_next_button="true"
+        app:show_previous_button="true" />
+
+    <include
+        android:id="@+id/loadingBox"
+        layout="@layout/view_loading" />
+
+    <!-- заголовок поверх видео: виден вместе с панелью управления -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="@drawable/bg_scrim_top"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/safe_h"
+        android:paddingTop="@dimen/safe_v"
+        android:paddingEnd="@dimen/safe_h"
+        android:paddingBottom="40dp">
+
+        <TextView
+            android:id="@+id/tvPlayerTitle"
+            style="@style/Text.Headline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textSize="24sp"
+            tools:text="Отпуск 2026.mp4" />
+
+        <TextView
+            android:id="@+id/tvPlayerSub"
+            style="@style/Text.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            tools:text="1080p • 12:04" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><color android:color="?attr/stvBg" /></item>
+    <item>
+        <shape>
+            <gradient android:type="radial" android:centerX="0.85" android:centerY="0.0"
+                android:gradientRadius="600dp" android:startColor="?attr/stvGlow" android:endColor="@android:color/transparent" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- поверхности -->
+    <color name="bg_dark">#FF0A0C11</color>
+    <color name="bg_sidebar">#FF10131A</color>
+    <color name="bg_card">#FF171B24</color>
+    <color name="bg_card_focus">#FF222937</color>
+    <color name="stroke">#FF262D3B</color>
+    <color name="scrim">#CC05070A</color>
+    <!-- акцент -->
+    <color name="accent">#FF5B8CFF</color>
+    <color name="accent_2">#FF9B6BFF</color>
+    <color name="accent_soft">#335B8CFF</color>
+    <!-- текст -->
+    <color name="text_primary">#FFF4F6FA</color>
+    <color name="text_secondary">#FF8E98AA</color>
+    <color name="text_secondary_strong">#FFC5CCD8</color>
+    <color name="text_tertiary">#FF5F6879</color>
+    <!-- состояния -->
+    <color name="success">#FF34C759</color>
+    <color name="danger">#FFFF5A5F</color>
+    <color name="warning">#FFFFB020</color>
+    <!-- категории (градиенты плейсхолдеров) -->
+    <color name="cat_photos_a">#FF3B6CF6</color>
+    <color name="cat_photos_b">#FF7C3AED</color>
+    <color name="cat_videos_a">#FFF43F5E</color>
+    <color name="cat_videos_b">#FFF59E0B</color>
+    <color name="cat_audio_a">#FF10B981</color>
+    <color name="cat_audio_b">#FF0EA5E9</color>
+    <color name="cat_docs_a">#FFF97316</color>
+    <color name="cat_docs_b">#FFEF4444</color>
+    <color name="cat_apps_a">#FF22C55E</color>
+    <color name="cat_apps_b">#FF14B8A6</color>
+    <color name="cat_links_a">#FF6366F1</color>
+    <color name="cat_links_b">#FF06B6D4</color>
+</resources>

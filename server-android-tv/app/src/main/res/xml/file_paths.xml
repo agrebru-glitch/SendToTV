@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="sandbox" path="sandbox/" />
+    <!-- песочница, перенесённая на общую память или USB/SD (для передачи файлов в VLC) -->
+    <external-files-path name="external" path="." />
+    <root-path name="volumes" path="." />
+</paths>

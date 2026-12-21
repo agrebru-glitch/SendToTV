@@ -1,0 +1,5 @@
+Domain list compiled from (domain-level rules only):
+- StevenBlack/hosts (MIT)
+- EasyList (GPLv3 / CC BY-SA 3.0)
+- RU AdList (CC BY-SA 3.0) https://github.com/dimisa-RUAdList/RUAdListCDN
+- uBlock Origin filters & badware (GPLv3) https://github.com/uBlockOrigin/uAssets

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1015" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<title>SendToTV</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-photos" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+  <symbol id="i-videos" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-documents" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
+  <symbol id="i-links" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+  <symbol id="i-remote" viewBox="0 0 24 24"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" x2="19" y1="5" y2="19"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" x2="5" y1="19" y2="5"/></symbol>
+  <symbol id="i-skip-forward" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" x2="19" y1="5" y2="19"/></symbol>
+  <symbol id="i-skip-back" viewBox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" x2="5" y1="19" y2="5"/></symbol>
+  <symbol id="i-rew" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-ff" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></symbol>
+  <symbol id="i-vol-up" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+  <symbol id="i-vol-down" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></symbol>
+  <symbol id="i-cast" viewBox="0 0 24 24"><path d="M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><path d="M2 12a9 9 0 0 1 8 8"/><path d="M2 16a5 5 0 0 1 4 4"/><line x1="2" x2="2.01" y1="20" y2="20"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
+  <symbol id="i-delete" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-paste" viewBox="0 0 24 24"><path d="M15 2H9a1 1 0 0 0-1 1v2c0 .6.4 1 1 1h6c.6 0 1-.4 1-1V3c0-.6-.4-1-1-1Z"/><path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2M16 4h2a2 2 0 0 1 2 2v2M11 14h10"/><path d="m17 10 4 4-4 4"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z"/><path d="M6 12h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-forward" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></symbol>
+  <symbol id="i-desktop" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+  <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></symbol>
+  <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="8" x2="14" y1="11" y2="11"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/></symbol>
+  <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/></symbol>
+</svg>
+
+<div class="app">
+  <!-- ===== боковая панель (ПК) / нижняя (телефон) ===== -->
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="/icon.png" alt="" width="32" height="32">
+      <div>
+        <div class="brand-name">SendToTV</div>
+        <div class="brand-tv"><span class="dot" id="dot"></span><span id="tvName">подключение…</span></div>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="storage" id="storage"></div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <div>
+        <h1 id="title">Главная</h1>
+        <div class="subtitle"><span id="subtitle"></span><span id="mobileState"></span></div>
+      </div>
+      <div class="top-actions">
+        <button class="btn ghost" id="clearCat" hidden><svg><use href="#i-delete"/></svg><span>Очистить раздел</span></button>
+        <label class="btn primary" for="fileInput"><svg><use href="#i-upload"/></svg><span>Отправить файлы</span></label>
+        <input type="file" id="fileInput" multiple hidden>
+        <input type="file" id="folderInput" webkitdirectory multiple hidden>
+      </div>
+    </header>
+
+    <!-- ===== отправка ===== -->
+    <section class="send" id="sendBox">
+      <div class="drop" id="drop">
+        <div class="drop-icon"><svg><use href="#i-upload"/></svg></div>
+        <div>
+          <div class="drop-title">Перетащите файлы сюда или <label for="fileInput" class="link">выберите</label> · <button type="button" class="link folder-button" id="pickFolder" hidden>Отправить папку</button></div>
+          <div class="drop-sub">Фото, видео, музыка, документы (PDF, Word, Excel, PowerPoint, EPUB, FB2…), APK и субтитры. Можно вставить из буфера — Ctrl+V.</div>
+        </div>
+      </div>
+      <form class="linkbar" id="linkForm" autocomplete="off">
+        <div class="field">
+          <svg><use href="#i-links"/></svg>
+          <input id="linkInput" type="text" inputmode="url" placeholder="Ссылка на видео, сайт или статью">
+          <button type="button" class="icon-btn" id="btnPaste" title="Вставить из буфера"><svg><use href="#i-paste"/></svg></button>
+        </div>
+        <label class="switch" title="Сразу открыть на телевизоре"><input type="checkbox" id="openNow" checked><span></span>Открыть на ТВ</label>
+        <button class="btn primary" type="submit"><svg><use href="#i-send"/></svg><span>Отправить</span></button>
+      </form>
+      <div id="queue"></div>
+    </section>
+
+    <!-- ===== содержимое ===== -->
+    <section id="content"></section>
+
+    <!-- ===== пульт: тачпад и клавиатура ===== -->
+    <section id="remote" hidden>
+      <div class="remote-grid">
+        <div class="pad-col">
+          <div class="pad-wrap" id="padWrap">
+            <div class="pad" id="pad" data-mode="dpad" tabindex="0">
+              <div class="pad-top"><span class="pad-chip" id="padModeLabel">Пульт телевизора</span><span class="pad-rtt" id="padRtt"></span></div>
+              <div class="pad-hint" id="padHint"></div>
+              <div class="pad-lock" id="padLock" hidden>
+                <div class="pad-lock-title">Курсор управляет телевизором</div>
+                <div>Чтобы вернуть его, нажмите <kbd>Esc</kbd></div>
+              </div>
+            </div>
+            <button class="icon-btn pad-fs" id="padFs" title="Во весь экран"><svg><use href="#i-maximize"/></svg></button>
+          </div>
+          <div class="pad-buttons" id="padButtons"></div>
+          <label class="sens">Чувствительность<input type="range" id="sens" min="0.5" max="2.5" step="0.1" value="1"></label>
+        </div>
+        <div class="remote-side">
+          <div class="card-box">
+            <div class="box-title">Печатать на телевизоре</div>
+            <div class="box-sub">Сначала выберите поле на странице — каждая буква появится на ТВ сразу.</div>
+            <div class="field">
+              <svg><use href="#i-keyboard"/></svg>
+              <input id="liveInput" placeholder="Начните печатать…" autocomplete="off" autocapitalize="off" spellcheck="false">
+            </div>
+            <div class="row-buttons">
+              <button class="btn small" data-key="enter">Enter ⏎</button>
+              <button class="btn small" data-key="backspace">⌫ Стереть</button>
+              <button class="btn small" data-key="tab">Tab</button>
+            </div>
+          </div>
+          <div class="card-box">
+            <div class="box-title">Открыть сайт на телевизоре</div>
+            <form class="field" id="openForm" autocomplete="off">
+              <svg><use href="#i-globe"/></svg>
+              <input id="openInput" inputmode="url" placeholder="youtube.com или поисковый запрос">
+              <button class="icon-btn" title="Открыть"><svg><use href="#i-send"/></svg></button>
+            </form>
+          </div>
+          <div class="card-box">
+            <div class="box-title">Браузер на ТВ</div>
+            <div class="row-buttons">
+              <button class="btn small" data-key="forward"><svg><use href="#i-forward"/></svg>Вперёд</button>
+              <button class="btn small" data-key="reload"><svg><use href="#i-refresh"/></svg>Обновить</button>
+              <button class="btn small" data-key="home"><svg><use href="#i-home"/></svg>Стартовая</button>
+              <button class="btn small" data-key="desktop"><svg><use href="#i-desktop"/></svg>ПК / моб.</button>
+              <button class="btn small" data-key="zoomOut"><svg><use href="#i-zoom-out"/></svg></button>
+              <button class="btn small" data-key="zoomIn"><svg><use href="#i-zoom-in"/></svg></button>
+              <button class="btn small danger" data-key="close"><svg><use href="#i-close"/></svg>Закрыть</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ===== сейчас на ТВ: вид зависит от типа (видео, фото, документ, браузер) ===== -->
+<div class="now" id="now" hidden>
+  <div class="now-thumb" id="nowThumb"></div>
+  <div class="now-info">
+    <div class="now-kind" id="nowKind"></div>
+    <div class="now-title" id="nowTitle"></div>
+    <div class="now-sub" id="nowSub"></div>
+    <div class="now-seek" id="nowSeekRow">
+      <span id="nowPos">0:00</span>
+      <input type="range" id="nowSeek" min="0" max="1000" value="0">
+      <span id="nowDur">0:00</span>
+    </div>
+  </div>
+  <div class="now-controls" id="nowControls"></div>
+  <div class="now-volume" id="nowVolume">
+    <button class="icon-btn" data-cmd="volumeDown" title="Тише"><svg><use href="#i-vol-down"/></svg></button>
+    <span id="nowVol">–</span>
+    <button class="icon-btn" data-cmd="volumeUp" title="Громче"><svg><use href="#i-vol-up"/></svg></button>
+    <button class="icon-btn" data-cmd="mute" title="Без звука"><svg><use href="#i-mute"/></svg></button>
+  </div>
+  <button class="icon-btn now-close" data-cmd="stop" title="Закрыть на телевизоре"><svg><use href="#i-x"/></svg><span>Закрыть</span></button>
+</div>
+
+<!-- просмотр фото в браузере -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="icon-btn lb-close" id="lbClose"><svg><use href="#i-close"/></svg></button>
+  <img id="lbImg" alt="">
+</div>
+
+<div class="toasts" id="toasts"></div>
+<div class="dragmask" id="dragmask"><div><svg><use href="#i-upload"/></svg>Отпустите, чтобы отправить на телевизор</div></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

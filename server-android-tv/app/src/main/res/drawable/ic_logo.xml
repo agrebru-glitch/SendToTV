@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Логотип SendToTV: плитка окрашивается в акцент текущей темы -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:fillColor="?attr/stvAccent" android:pathData="M23.00,0.00H77.00A23.00,23.00 0 0,1 100.00,23.00V77.00A23.00,23.00 0 0,1 77.00,100.00H23.00A23.00,23.00 0 0,1 0.00,77.00V23.00A23.00,23.00 0 0,1 23.00,0.00Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeAlpha="0.38" android:strokeWidth="6.5" android:pathData="M30.80,24.00H69.20A16.80,16.80 0 0,1 86.00,40.80V63.20A16.80,16.80 0 0,1 69.20,80.00H30.80A16.80,16.80 0 0,1 14.00,63.20V40.80A16.80,16.80 0 0,1 30.80,24.00Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeAlpha="0.7" android:strokeWidth="6.5" android:pathData="M36.40,33.00H63.60A11.40,11.40 0 0,1 75.00,44.40V59.60A11.40,11.40 0 0,1 63.60,71.00H36.40A11.40,11.40 0 0,1 25.00,59.60V44.40A11.40,11.40 0 0,1 36.40,33.00Z" />
+    <path android:fillColor="?attr/stvAccent" android:pathData="M50.0,56.0L35.0,100L65.0,100Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M42.50,44.00H57.50A4.50,4.50 0 0,1 62.00,48.50V55.50A4.50,4.50 0 0,1 57.50,60.00H42.50A4.50,4.50 0 0,1 38.00,55.50V48.50A4.50,4.50 0 0,1 42.50,44.00Z" />
+</vector>

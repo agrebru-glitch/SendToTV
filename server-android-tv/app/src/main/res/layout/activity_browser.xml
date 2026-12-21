@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/browserRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/stvBg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- панель как у браузера на ПК -->
+        <LinearLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="?attr/stvSidebar"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageButton android:id="@+id/btnBack" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_0" android:src="@drawable/ic_back" />
+            <ImageButton android:id="@+id/btnForward" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_1" android:src="@drawable/ic_forward" />
+            <ImageButton android:id="@+id/btnReload" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_2" android:src="@drawable/ic_refresh" />
+            <ImageButton android:id="@+id/btnHome" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_3" android:src="@drawable/ic_home" />
+
+            <EditText
+                android:id="@+id/urlField"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_url_field"
+                android:drawableStart="@drawable/ic_search_small"
+                android:drawablePadding="10dp"
+                android:hint="@string/browser_url_hint"
+                android:imeOptions="actionGo"
+                android:importantForAutofill="no"
+                android:inputType="textUri"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:selectAllOnFocus="true"
+                android:singleLine="true"
+                android:textColor="?attr/stvText"
+                android:textColorHint="?attr/stvText3"
+                android:textSize="15sp" />
+
+            <ImageButton android:id="@+id/btnZoomOut" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_4" android:src="@drawable/ic_zoom_out" />
+            <ImageButton android:id="@+id/btnZoomIn" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_5" android:src="@drawable/ic_zoom_in" />
+            <ImageButton android:id="@+id/btnDesktop" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_6" android:src="@drawable/ic_desktop" />
+            <ImageButton android:id="@+id/btnCursor" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_7" android:src="@drawable/ic_mouse" />
+            <ImageButton android:id="@+id/btnKeyboard" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_8" android:src="@drawable/ic_keyboard" />
+            <ImageButton android:id="@+id/btnFullscreen" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_9" android:src="@drawable/ic_fullscreen" />
+            <ImageButton android:id="@+id/btnClose" style="@style/ToolbarButton" android:contentDescription="@string/browser_btn_10" android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <WebView
+                android:id="@+id/webView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <LinearLayout
+                android:id="@+id/zoneUp"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_gravity="top"
+                android:alpha="0"
+                android:background="@drawable/bg_zone_up"
+                android:gravity="center_horizontal|top"
+                android:orientation="vertical"
+                android:paddingTop="8dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/zoneUpText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/browser_zone_up"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.75"
+                    android:text="@string/browser_zone_up_hint"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/zoneDown"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_gravity="bottom"
+                android:alpha="0"
+                android:background="@drawable/bg_zone_down"
+                android:gravity="center_horizontal|bottom"
+                android:orientation="vertical"
+                android:paddingBottom="10dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/browser_zone_down"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:layout_gravity="top"
+                android:indeterminate="false"
+                android:max="100"
+                android:progressTint="?attr/stvAccent"
+                android:progressBackgroundTint="@android:color/transparent"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- первая загрузка страницы -->
+    <include
+        android:id="@+id/loadingBox"
+        layout="@layout/view_loading" />
+
+    <!-- полноэкранное видео со страницы -->
+    <FrameLayout
+        android:id="@+id/fullscreenContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/black"
+        android:visibility="gone" />
+
+    <com.sendtotv.server.browser.CursorView
+        android:id="@+id/cursor"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="@dimen/safe_v"
+        android:alpha="0"
+        android:background="@drawable/bg_toast"
+        android:paddingStart="18dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="10dp"
+        android:textColor="?attr/stvText"
+        android:textSize="15sp" />
+</FrameLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="stvBg" format="color" />
+    <attr name="stvSidebar" format="color" />
+    <attr name="stvSidebarFade" format="color" />
+    <attr name="stvSurface" format="color" />
+    <attr name="stvSurfaceFocus" format="color" />
+    <attr name="stvStroke" format="color" />
+    <attr name="stvAccent" format="color" />
+    <attr name="stvAccent2" format="color" />
+    <attr name="stvAccentSoft" format="color" />
+    <attr name="stvAccentText" format="color" />
+    <attr name="stvGlow" format="color" />
+    <attr name="stvText" format="color" />
+    <attr name="stvText2" format="color" />
+    <attr name="stvText2Strong" format="color" />
+    <attr name="stvText3" format="color" />
+    <attr name="stvOnFocus" format="color" />
+    <attr name="stvFocusA" format="color" />
+    <attr name="stvFocusB" format="color" />
+</resources>

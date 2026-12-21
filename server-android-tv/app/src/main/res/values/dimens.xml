@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android TV Design: безопасная зона ~5% от 960×540dp -->
+    <dimen name="safe_h">48dp</dimen>
+    <dimen name="safe_v">27dp</dimen>
+    <dimen name="rail_collapsed">72dp</dimen>
+    <dimen name="rail_expanded">264dp</dimen>
+</resources>

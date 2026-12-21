@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="640dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="32dp">
+
+    <ImageView
+        android:id="@+id/connectQr"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:background="@drawable/bg_qr"
+        android:importantForAccessibility="no"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/Text.Headline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/connect_title"
+            android:textSize="22sp" />
+
+        <TextView
+            style="@style/Text.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingMultiplier="1.2"
+            android:text="@string/connect_text" />
+
+        <TextView
+            android:id="@+id/connectAddress"
+            style="@style/Text.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="?attr/stvAccent"
+            android:textSize="22sp"
+            tools:text="http://192.168.1.20:8570" />
+
+        <TextView
+            android:id="@+id/connectName"
+            style="@style/Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            tools:text="Гостиная" />
+
+        <TextView
+            android:id="@+id/connectClose"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_action_row"
+            android:focusable="true"
+            android:clickable="true"
+            android:gravity="center"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/done"
+            android:textColor="@color/button_content"
+            android:textSize="15sp" />
+    </LinearLayout>
+</LinearLayout>

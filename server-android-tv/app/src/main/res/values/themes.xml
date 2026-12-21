@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Сгенерировано: темы «Графит», «Полночь», «Чёрная» (+ акценты). -->
+<resources>
+    <style name="Theme.SendToTV.Base" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/FadeAnimation</item>
+    </style>
+    <style name="Theme.SendToTV" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#0A0C11</item>
+        <item name="stvSidebar">#0D1016</item>
+        <item name="stvSidebarFade">#D90D1016</item>
+        <item name="stvSurface">#171B24</item>
+        <item name="stvSurfaceFocus">#222937</item>
+        <item name="stvStroke">#262D3B</item>
+        <item name="stvAccent">#7C9CF0</item>
+        <item name="stvAccent2">#A68CF0</item>
+        <item name="stvAccentSoft">#2E7C9CF0</item>
+        <item name="stvAccentText">#C3D2FA</item>
+        <item name="stvGlow">#1F7C9CF0</item>
+        <item name="stvText">#F4F6FA</item>
+        <item name="stvText2">#8E98AA</item>
+        <item name="stvText2Strong">#C5CCD8</item>
+        <item name="stvText3">#5F6879</item>
+        <item name="stvOnFocus">#0A0C11</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#D9E1F5</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Midnight" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#060A17</item>
+        <item name="stvSidebar">#09102A</item>
+        <item name="stvSidebarFade">#D909102A</item>
+        <item name="stvSurface">#101A36</item>
+        <item name="stvSurfaceFocus">#19264A</item>
+        <item name="stvStroke">#22315C</item>
+        <item name="stvAccent">#6CC3E8</item>
+        <item name="stvAccent2">#9AA3F0</item>
+        <item name="stvAccentSoft">#2E6CC3E8</item>
+        <item name="stvAccentText">#BFE6F7</item>
+        <item name="stvGlow">#266CC3E8</item>
+        <item name="stvText">#EEF3FF</item>
+        <item name="stvText2">#8C9BC0</item>
+        <item name="stvText2Strong">#C2CCE6</item>
+        <item name="stvText3">#56648A</item>
+        <item name="stvOnFocus">#060A17</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#D5E9F4</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Blue" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#040508</item>
+        <item name="stvSidebarFade">#E6040508</item>
+        <item name="stvSurface">#0A0D15</item>
+        <item name="stvSurfaceFocus">#131928</item>
+        <item name="stvStroke">#182134</item>
+        <item name="stvAccent">#6F95EE</item>
+        <item name="stvAccent2">#93B0F2</item>
+        <item name="stvAccentSoft">#386F95EE</item>
+        <item name="stvAccentText">#BECFF7</item>
+        <item name="stvGlow">#246F95EE</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#969AA8</item>
+        <item name="stvText2Strong">#CCCED7</item>
+        <item name="stvText3">#616575</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#D6DFF5</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Violet" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#060508</item>
+        <item name="stvSidebarFade">#E6060508</item>
+        <item name="stvSurface">#0F0D15</item>
+        <item name="stvSurfaceFocus">#1C1828</item>
+        <item name="stvStroke">#241F33</item>
+        <item name="stvAccent">#A58BEA</item>
+        <item name="stvAccent2">#BCA8EF</item>
+        <item name="stvAccentSoft">#38A58BEA</item>
+        <item name="stvAccentText">#D6CBF6</item>
+        <item name="stvGlow">#24A58BEA</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#9B98A7</item>
+        <item name="stvText2Strong">#CFCED7</item>
+        <item name="stvText3">#676474</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#E2DDF4</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Green" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#030705</item>
+        <item name="stvSidebarFade">#E6030705</item>
+        <item name="stvSurface">#08120D</item>
+        <item name="stvSurfaceFocus">#102118</item>
+        <item name="stvStroke">#142B1F</item>
+        <item name="stvAccent">#5CC48E</item>
+        <item name="stvAccent2">#85D3AA</item>
+        <item name="stvAccentSoft">#385CC48E</item>
+        <item name="stvAccentText">#B6E4CC</item>
+        <item name="stvGlow">#245CC48E</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#949E9E</item>
+        <item name="stvText2Strong">#CBD1D2</item>
+        <item name="stvText3">#5F6B69</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#D2E9E0</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Orange" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#080604</item>
+        <item name="stvSidebarFade">#E6080604</item>
+        <item name="stvSurface">#150E0A</item>
+        <item name="stvSurfaceFocus">#271B12</item>
+        <item name="stvStroke">#332317</item>
+        <item name="stvAccent">#E8A06A</item>
+        <item name="stvAccent2">#EEB88F</item>
+        <item name="stvAccentSoft">#38E8A06A</item>
+        <item name="stvAccentText">#F5D4BC</item>
+        <item name="stvGlow">#24E8A06A</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#A29B9B</item>
+        <item name="stvText2Strong">#D3CFD0</item>
+        <item name="stvText3">#6F6765</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#F1E2D8</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Pink" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#080506</item>
+        <item name="stvSidebarFade">#E6080506</item>
+        <item name="stvSurface">#150C10</item>
+        <item name="stvSurfaceFocus">#27171E</item>
+        <item name="stvStroke">#321E27</item>
+        <item name="stvAccent">#E58AB3</item>
+        <item name="stvAccent2">#ECA7C6</item>
+        <item name="stvAccentSoft">#38E58AB3</item>
+        <item name="stvAccentText">#F3CADD</item>
+        <item name="stvGlow">#24E58AB3</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#A298A2</item>
+        <item name="stvText2Strong">#D3CED4</item>
+        <item name="stvText3">#6F646D</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#F0DDE8</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Red" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#080404</item>
+        <item name="stvSidebarFade">#E6080404</item>
+        <item name="stvSurface">#140B0C</item>
+        <item name="stvSurfaceFocus">#261516</item>
+        <item name="stvStroke">#311B1C</item>
+        <item name="stvAccent">#E07A80</item>
+        <item name="stvAccent2">#E89BA0</item>
+        <item name="stvAccentSoft">#38E07A80</item>
+        <item name="stvAccentText">#F1C3C6</item>
+        <item name="stvGlow">#24E07A80</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#A1979D</item>
+        <item name="stvText2Strong">#D3CDD1</item>
+        <item name="stvText3">#6E6267</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#EFD9DD</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Teal" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#030707</item>
+        <item name="stvSidebarFade">#E6030707</item>
+        <item name="stvSurface">#081211</item>
+        <item name="stvSurfaceFocus">#102220</item>
+        <item name="stvStroke">#142C2A</item>
+        <item name="stvAccent">#5CC7BE</item>
+        <item name="stvAccent2">#85D5CE</item>
+        <item name="stvAccentSoft">#385CC7BE</item>
+        <item name="stvAccentText">#B6E6E2</item>
+        <item name="stvGlow">#245CC7BE</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#949EA3</item>
+        <item name="stvText2Strong">#CBD1D5</item>
+        <item name="stvText3">#5F6B6F</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#D2EAEA</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+    <style name="Theme.SendToTV.Black.Yellow" parent="Theme.SendToTV.Base">
+        <item name="stvBg">#000000</item>
+        <item name="stvSidebar">#080704</item>
+        <item name="stvSidebarFade">#E6080704</item>
+        <item name="stvSurface">#14110A</item>
+        <item name="stvSurfaceFocus">#272112</item>
+        <item name="stvStroke">#322B17</item>
+        <item name="stvAccent">#E3C26A</item>
+        <item name="stvAccent2">#EAD18F</item>
+        <item name="stvAccentSoft">#38E3C26A</item>
+        <item name="stvAccentText">#F2E4BC</item>
+        <item name="stvGlow">#24E3C26A</item>
+        <item name="stvText">#FFFFFF</item>
+        <item name="stvText2">#A19E9B</item>
+        <item name="stvText2Strong">#D3D1D0</item>
+        <item name="stvText3">#6F6B65</item>
+        <item name="stvOnFocus">#000000</item>
+        <item name="stvFocusA">#F3F4F7</item>
+        <item name="stvFocusB">#EFE9D8</item>
+        <item name="android:windowBackground">?attr/stvBg</item>
+        <item name="android:colorBackground">?attr/stvBg</item>
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorPrimaryVariant">?attr/stvAccent2</item>
+        <item name="colorSecondary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+        <item name="android:statusBarColor">?attr/stvBg</item>
+        <item name="android:navigationBarColor">?attr/stvBg</item>
+    </style>
+
+    <!-- накладывается поверх выбранной темы у плеера и просмотра фото -->
+    <style name="ThemeOverlay.SendToTV.Fullscreen" parent="">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="ThemeOverlay.SendToTV.NoAnimations" parent="">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="Theme.SendToTV.Dialog" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimAmount">0.7</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+    </style>
+
+    <style name="Theme.SendToTV.Alert" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">?attr/stvAccent</item>
+        <item name="colorAccent">?attr/stvAccent</item>
+        <item name="android:background">?attr/stvSurface</item>
+        <item name="android:textColorPrimary">?attr/stvText</item>
+        <item name="android:textColorSecondary">?attr/stvText2</item>
+    </style>
+
+    <style name="FadeAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+    </style>
+
+    <style name="ToolbarButton">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_marginStart">2dp</item>
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:tint">@color/button_content</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Shape.Rounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- текстовые стили: TV type scale (Material 3 для ТВ, Roboto) -->
+    <style name="Text" />
+    <style name="Text.Display">
+        <item name="android:textColor">?attr/stvText</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="Text.Headline">
+        <item name="android:textColor">?attr/stvText</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="Text.Label">
+        <item name="android:textColor">?attr/stvText2</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Text.Title">
+        <item name="android:textColor">?attr/stvText</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Text.Body">
+        <item name="android:textColor">?attr/stvText2</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="Text.Caption">
+        <item name="android:textColor">?attr/stvText2</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>
